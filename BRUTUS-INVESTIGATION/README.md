@@ -116,7 +116,6 @@ Authentication logs were used to correlate these activities and reconstruct the 
 - Grep
 - Python
 - MITRE ATT&CK Framework
-- Hack The Box Sherlocks
 - GitHub
 
 ## Skills Demonstrated
