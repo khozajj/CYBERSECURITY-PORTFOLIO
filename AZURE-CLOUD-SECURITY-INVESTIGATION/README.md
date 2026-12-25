@@ -920,6 +920,20 @@ Observed output:
 azure-activity-log-public.csv: OK
 ```
 
+
+### Post-Publication Verification
+
+The published evidence and checksum were downloaded from GitHub and successfully verified using SHA-256.
+
+The downloaded CSV matched the trusted local public evidence baseline.
+
+**SHA-256:**
+
+`e269cedded1d4b76eb5e562a29af4bec731a7cc91714c77d06aaa1b590e66e9c`
+
+**Result:** Passed. No evidence modification detected.
+
+
 ### Evidence Transformation Results
 
 | Metric | Original Evidence | Sanitised Evidence | Public Evidence |
