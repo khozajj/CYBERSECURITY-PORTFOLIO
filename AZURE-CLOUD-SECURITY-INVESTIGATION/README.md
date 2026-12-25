@@ -1297,45 +1297,6 @@ azure-activity-log-public.csv: OK
 
 A successful verification confirms that the downloaded evidence matches the published checksum.
 
-### Investigation Screenshots
-
-The following screenshots are intended to provide visual documentation of the investigation procedures and observed results.
-
-#### Figure 1: Azure Resource Group Configuration
-
-![Azure Resource Group Configuration](screenshots/01-resource-group.png)
-
-Resource group configuration and resource tagging within the Azure training environment.
-
-#### Figure 2: Management Lock Configuration
-
-![Management Lock Configuration](screenshots/02-resource-lock-configuration.png)
-
-Configuration of the CanNotDelete management lock protecting the training resource group.
-
-#### Figure 3: Blocked Resource Group Deletion
-
-![Blocked Resource Group Deletion](screenshots/03-blocked-resource-group-deletion.png)
-
-Azure management lock enforcement preventing resource group deletion.
-
-#### Figure 4: Azure Activity Log Timeline
-
-![Azure Activity Log Timeline](screenshots/04-activity-log-timeline.png)
-
-Administrative events associated with resource group configuration, management lock creation and failed deletion attempts.
-
-#### Figure 5: Failed Deletion Event Details
-
-![Failed Deletion Event Details](screenshots/05-failed-deletion-event-details.png)
-
-Detailed Azure Activity Log information supporting the identification of the ScopeLocked error and HTTP 409 Conflict response.
-
-#### Figure 6: Evidence Integrity Verification
-
-![Evidence Integrity Verification](screenshots/06-evidence-integrity-verification.png)
-
-Command-line evidence hashing, integrity verification and controlled tampering detection.
 
 ### Investigation Commands
 
@@ -1364,13 +1325,6 @@ AZURE-CLOUD-SECURITY-INVESTIGATION/
 ├── evidence/
 │   ├── azure-activity-log-public.csv
 │   └── azure-activity-log-public.sha256
-├── screenshots/
-│   ├── 01-resource-group.png
-│   ├── 02-resource-lock-configuration.png
-│   ├── 03-blocked-resource-group-deletion.png
-│   ├── 04-activity-log-timeline.png
-│   ├── 05-failed-deletion-event-details.png
-│   └── 06-evidence-integrity-verification.png
 └── commands/
     └── investigation-commands.md
 ```
